@@ -208,7 +208,21 @@ nav .btn{min-height:44px;padding:0 18px;font-size:15px}
 .plan .btn{width:100%}
 .plan:not(.top) .btn{background:var(--inv);color:var(--invink)}
 .note{margin-top:22px;color:var(--soft);font-size:14px}
-@media(max-width:960px){.plans{grid-template-columns:minmax(0,1fr);max-width:520px}}
+.pager{display:none}
+@media(max-width:960px){
+.plans{--gut:max(5vw,16px);display:flex;gap:14px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);margin-inline:calc(var(--gut)*-1);padding:4px var(--gut) 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.plans::-webkit-scrollbar{display:none}
+.plan{flex:0 0 min(84%,400px);scroll-snap-align:start;scroll-snap-stop:always;padding:28px 24px}
+.pager{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:18px}
+.pager button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:opacity .2s}
+.pager button:disabled{opacity:.3;cursor:default}
+.pager svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dots{display:flex;gap:8px}
+.dots button{width:8px;height:8px;padding:0;border:0;border-radius:4px;background:var(--line);transition:width .25s,background .25s}
+.dots button[aria-current="true"]{width:24px;background:var(--wa)}
+.swipe{display:block;text-align:center;font-size:13px;color:var(--soft);margin-top:10px}
+}
+@media(min-width:961px){.swipe{display:none}}
 
 /* proceso */
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative}
@@ -427,6 +441,12 @@ footer.site .logo{color:#fff}
         <a class="btn" data-wa="Hola Nextweb, me interesa el plan de mantenimiento." href="#contacto">Quiero mantenimiento</a>
       </article>
     </div>
+    <div class="pager" aria-label="Cambiar de paquete">
+      <button type="button" class="prev" aria-label="Paquete anterior"><svg viewBox="0 0 20 20"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg></button>
+      <div class="dots"></div>
+      <button type="button" class="next" aria-label="Paquete siguiente"><svg viewBox="0 0 20 20"><path d="M7.5 4.5 13 10l-5.5 5.5"/></svg></button>
+    </div>
+    <span class="swipe">Desliza para ver los 3 paquetes</span>
     <p class="note">Precios en pesos mexicanos. Si necesitas factura, se suma el IVA. Cada paquete incluye 2 rondas de cambios.</p>
   </div>
 </section>
@@ -540,6 +560,37 @@ footer.site .logo{color:#fff}
   } else {
     document.body.classList.add('soon');
   }
+
+  // Paquetes: en celular se deslizan uno por uno, con puntos y flechas.
+  const plans = document.querySelector('.plans'), cards = [...plans.querySelectorAll('.plan')];
+  const pager = document.querySelector('.pager'), dots = pager.querySelector('.dots');
+  const prev = pager.querySelector('.prev'), next = pager.querySelector('.next');
+  cards.forEach((c, i) => {
+    const d = document.createElement('button');
+    d.type = 'button';
+    d.setAttribute('aria-label', 'Ver ' + c.querySelector('h3').textContent);
+    d.onclick = () => go(i);
+    dots.appendChild(d);
+  });
+  const go = i => {
+    i = Math.max(0, Math.min(cards.length - 1, i));
+    plans.scrollTo({ left: cards[i].offsetLeft - cards[0].offsetLeft, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  };
+  let cur = -1;
+  const mark = () => {
+    const x = plans.scrollLeft, max = plans.scrollWidth - plans.clientWidth;
+    let i = 0, best = Infinity;
+    cards.forEach((c, k) => { const dd = Math.abs(c.offsetLeft - cards[0].offsetLeft - x); if (dd < best) { best = dd; i = k; } });
+    if (max > 0 && x >= max - 4) i = cards.length - 1;
+    if (i === cur) return;
+    cur = i;
+    [...dots.children].forEach((d, k) => d.setAttribute('aria-current', k === i ? 'true' : 'false'));
+    prev.disabled = i === 0; next.disabled = i === cards.length - 1;
+  };
+  prev.onclick = () => go(cur - 1); next.onclick = () => go(cur + 1);
+  plans.addEventListener('scroll', () => requestAnimationFrame(mark), { passive: true });
+  addEventListener('resize', () => { cur = -1; mark(); });
+  mark();
 
   // Portada: escala el escenario y hace girar el anillo de tarjetas.
   const box = document.getElementById('ohs'), view = document.getElementById('ohview'), stage = document.getElementById('stage'), spin = document.getElementById('spin');
