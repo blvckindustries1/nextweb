@@ -237,33 +237,117 @@ nav .btn{min-height:44px;padding:0 18px;font-size:15px}
 /* muestras */
 .demos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .demo{border-radius:26px;overflow:hidden;border:1px solid var(--line);background:var(--bg);display:flex;flex-direction:column;box-shadow:0 24px 48px -30px rgba(0,0,0,.45)}
-.mp{height:560px;display:flex;flex-direction:column;background:var(--pg);color:var(--tx);position:relative;overflow:hidden;font-size:13px;line-height:1.35}
-.mp-nav{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;font-weight:800;font-size:13px;letter-spacing:.02em}
-.mp-nav svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
-.mp-hero{position:relative;margin:0 10px;border-radius:18px;padding:20px 18px 18px;background:var(--hero);color:var(--hx);overflow:hidden;min-height:196px;display:flex;flex-direction:column}
-.mp-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 20%,rgba(255,255,255,.28),transparent 45%),radial-gradient(circle at 10% 110%,rgba(0,0,0,.22),transparent 55%)}
-.mp-art{position:absolute;right:-18px;bottom:-14px;width:128px;height:128px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;opacity:.3;transform:rotate(-12deg)}
-.mp-hero>*{position:relative}
-.mp-hero small{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
-.mp-hero strong{font-size:25px;line-height:1.02;letter-spacing:-.03em;font-weight:800;margin:6px 0 6px;max-width:80%}
-.mp-hero p{font-size:12.5px;opacity:.9;max-width:78%}
-.mp-wa{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:7px;background:#25d366;color:#06210f;font-weight:700;font-size:12.5px;border-radius:99px;padding:8px 14px 8px 11px;box-shadow:0 8px 18px -8px rgba(0,0,0,.45)}
-.mp-wa svg,.mp-fab svg{width:15px;height:15px;fill:currentColor}
-.mp-body{flex:1;display:flex;flex-direction:column;padding:14px 16px 16px;min-height:0}
-.mp-body h5{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:-.01em}
-.mp-list{list-style:none;margin:0;padding:0}
-.mp-list li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed var(--ln)}
-.mp-list b{color:var(--ac);font-weight:800}
-.mp-info{flex:1;display:grid;grid-template-columns:1fr 1.15fr;gap:10px;margin-top:12px;min-height:96px}
-.mp-hr{border-radius:14px;background:var(--box);padding:11px 12px;display:flex;flex-direction:column;gap:4px;font-size:12px}
-.mp-hr i{font-style:normal;font-weight:800;font-size:12px;display:flex;align-items:center;gap:5px}
-.mp-hr i::before{content:"";width:7px;height:7px;border-radius:50%;background:#25d366}
-.mp-hr span{opacity:.8}
-.mp-map{position:relative;border-radius:14px;overflow:hidden;background:linear-gradient(90deg,transparent 46%,var(--road) 46% 54%,transparent 54%),linear-gradient(0deg,transparent 40%,var(--road) 40% 48%,transparent 48%),linear-gradient(28deg,transparent 70%,var(--road) 70% 75%,transparent 75%),var(--mapbg)}
-.mp-map::after{content:"";position:absolute;left:50%;top:44%;width:18px;height:18px;margin:-18px 0 0 -9px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--ac);box-shadow:0 0 0 3px rgba(255,255,255,.85)}
-.mp-fab{position:absolute;right:14px;bottom:14px;width:40px;height:40px;border-radius:50%;background:#25d366;color:#06210f;display:grid;place-items:center;box-shadow:0 10px 20px -8px rgba(0,0,0,.5)}
 .demo footer{padding:12px 16px;display:flex;justify-content:space-between;gap:8px;font-size:14px;border-top:1px solid var(--line)}
 .demo footer small{color:var(--soft)}
+.mp{height:560px;position:relative;overflow:hidden;display:flex;flex-direction:column;font-size:13px;line-height:1.35;text-align:left}
+.mp button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mp svg{flex:none}
+.mp .wa svg{width:15px;height:15px;fill:currentColor}
+.mp .serif{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+
+/* 1 · Taquería: colorida y divertida, arma tu orden */
+.t1{background:#ffd23f;color:#1d1a16}
+.t1 .xtop{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 6px}
+.t1 .xlogo{background:#1d1a16;color:#ffd23f;font-weight:900;font-size:13px;letter-spacing:.06em;padding:6px 11px;border-radius:99px;transform:rotate(-3deg)}
+.t1 .xopen{font-size:11px;font-weight:800;background:#fff;border:2px solid #1d1a16;border-radius:99px;padding:3px 9px;display:flex;align-items:center;gap:5px}
+.t1 .xopen::before{content:"";width:7px;height:7px;border-radius:50%;background:#25d366}
+.t1 .xhero{position:relative;padding:6px 16px 10px}
+.t1 h4{margin:0;max-width:72%;font-size:30px;line-height:.9;font-weight:900;letter-spacing:-.04em;text-transform:uppercase;text-shadow:3px 3px 0 #ff4f8b}
+.t1 .xhero p{margin:9px 0 0;font-weight:600;font-size:13px;max-width:70%}
+.t1 .xstk{position:absolute;right:14px;top:4px;width:70px;height:70px;border-radius:50%;background:#ff4f8b;color:#fff;display:grid;place-items:center;text-align:center;font-weight:900;font-size:11px;line-height:1.05;transform:rotate(12deg);border:2px solid #1d1a16;box-shadow:3px 3px 0 #1d1a16}
+.t1 .xstk b{display:block;font-size:19px}
+.t1 .xorder{flex:1;margin:4px 12px 72px;background:#fff;border:2px solid #1d1a16;border-radius:18px;box-shadow:4px 4px 0 #1d1a16;padding:12px 12px 8px;display:flex;flex-direction:column;min-height:0}
+.t1 .xtot{margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;padding-top:8px;border-top:2px solid #1d1a16;font-weight:900}
+.t1 .xtot b{font-size:20px;letter-spacing:-.02em}
+.t1 .xorder h5{margin:0 0 4px;font-size:14px;font-weight:900;display:flex;justify-content:space-between}
+.t1 .xorder h5 small{font-weight:600;color:#7a6f63;font-size:11px}
+.t1 .xrow{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:2px dotted #e8dcc8}
+.t1 .xrow .xic{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-weight:900;font-size:12px;color:#fff}
+.t1 .xrow .xnm{flex:1;font-weight:700;font-size:12.5px;line-height:1.15}
+.t1 .xrow .xnm small{display:block;font-weight:600;color:#7a6f63;font-size:11px}
+.t1 .xqty{display:flex;align-items:center;gap:6px;font-weight:900}
+.t1 .xqty button{width:24px;height:24px;border-radius:8px;border:2px solid #1d1a16;display:grid;place-items:center;font-size:15px;line-height:1;background:#fff}
+.t1 .xqty button.xadd{background:#1d1a16;color:#ffd23f}
+.t1 .xqty output{min-width:14px;text-align:center}
+.t1 .xsend{position:absolute;left:12px;right:12px;bottom:12px;height:48px;border-radius:16px;background:#1d1a16;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 8px 0 14px;font-weight:800}
+.t1 .xsend span{display:flex;align-items:center;gap:7px;background:#25d366;color:#06210f;border-radius:11px;padding:8px 11px;font-size:12.5px}
+
+/* 2 · Tienda de ropa: minimal, con carrito */
+.t2{background:#fff;color:#111}
+.t2 .xtop{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 10px}
+.t2 .xlogo{font-weight:800;letter-spacing:.32em;font-size:14px}
+.t2 .xbag{position:relative;width:26px;height:26px;display:grid;place-items:center}
+.t2 .xbag svg{width:20px;height:20px;fill:none;stroke:#111;stroke-width:1.7;stroke-linejoin:round}
+.t2 .xbag output{position:absolute;right:-4px;top:-3px;min-width:16px;height:16px;border-radius:8px;background:#111;color:#fff;font-size:10px;font-weight:700;display:grid;place-items:center;padding:0 4px;transition:transform .2s}
+.t2 .xbag output.xpop{transform:scale(1.35)}
+.t2 .xann{background:#111;color:#fff;text-align:center;font-size:10.5px;letter-spacing:.08em;padding:5px 0;text-transform:uppercase}
+.t2 .xhead{display:flex;align-items:baseline;justify-content:space-between;padding:12px 16px 8px}
+.t2 .xhead b{font-size:18px;font-weight:700;letter-spacing:-.02em}
+.t2 .xhead small{font-size:11.5px;color:#777;text-decoration:underline}
+.t2 .xcats{display:flex;gap:6px;padding:0 16px 10px;overflow:hidden}
+.t2 .xcats span{font-size:11px;font-weight:600;border:1px solid #ddd;border-radius:99px;padding:4px 10px;white-space:nowrap}
+.t2 .xcats span:first-child{background:#111;color:#fff;border-color:#111}
+.t2 .xgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px 10px;padding:0 12px}
+.t2 .xprod .ximg{height:100px;border-radius:12px;display:grid;place-items:center;position:relative}
+.t2 .xprod .ximg svg{width:70%;height:82%}
+.t2 .xprod .ximg i{position:absolute;left:7px;top:7px;font-style:normal;font-size:9.5px;font-weight:700;background:#fff;border-radius:99px;padding:2px 7px;letter-spacing:.04em}
+.t2 .xprod .xnm{display:flex;justify-content:space-between;gap:6px;margin-top:6px;font-size:11.5px;font-weight:600}
+.t2 .xprod .xnm b{font-weight:800}
+.t2 .xopts{position:absolute;left:6px;bottom:6px;display:flex;gap:3px}
+.t2 .xopts button{min-width:20px;padding:0 5px;height:20px;border-radius:6px;background:#fff;font-size:9.5px;font-weight:700;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.t2 .xopts button[aria-pressed="true"]{background:#111;color:#fff}
+.t2 .xadd{display:block;width:100%;height:26px;margin-top:6px;border-radius:8px;background:#111!important;color:#fff!important;font-size:11px!important;font-weight:700;transition:background .2s}
+.t2 .xadd.xok{background:#25d366!important;color:#06210f!important}
+.t2 .xcart{position:absolute;left:10px;right:10px;bottom:10px;height:52px;border-radius:14px;background:#111;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 7px 0 14px;box-shadow:0 12px 24px -10px rgba(0,0,0,.5)}
+.t2 .xcart small{display:block;font-size:10.5px;color:#aaa}
+.t2 .xcart b{font-size:15px}
+.t2 .xcart span{background:#fff;color:#111;border-radius:10px;padding:9px 12px;font-weight:700;font-size:12px}
+
+/* 3 · Barbería: oscura y premium, agenda tu cita */
+.t3{background:#0d0d0d;color:#efe6d8}
+.t3 .xtop{display:flex;align-items:center;justify-content:space-between;padding:15px 16px 10px}
+.t3 .xlogo{font-size:14px;letter-spacing:.42em;font-weight:600}
+.t3 .xtop small{font-size:10px;letter-spacing:.18em;color:#c9a15b;border:1px solid #c9a15b;border-radius:99px;padding:3px 9px}
+.t3 .xhero{position:relative;margin:0 12px;height:150px;border-radius:16px;overflow:hidden;background:repeating-linear-gradient(135deg,rgba(201,161,91,.09) 0 10px,transparent 10px 22px),radial-gradient(circle at 75% 30%,#3a2e1f,#111 70%)}
+.t3 .xhero svg{position:absolute;right:-6px;top:10px;width:120px;height:120px;fill:none;stroke:#c9a15b;stroke-width:1;stroke-linecap:round;opacity:.75;transform:rotate(-20deg)}
+.t3 .xhero h4{position:absolute;left:16px;bottom:14px;margin:0;font-size:26px;line-height:1.02;font-weight:400;font-style:italic;max-width:70%}
+.t3 .xlbl{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:#c9a15b;padding:14px 16px 8px}
+.t3 .xwho{display:flex;gap:12px;padding:0 16px}
+.t3 .xwho button{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10.5px;color:#a79e91}
+.t3 .xwho i{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:13px;background:#1f1c18;color:#efe6d8;box-shadow:0 0 0 1px #2d2a25}
+.t3 .xwho button[aria-pressed="true"]{color:#efe6d8}
+.t3 .xwho button[aria-pressed="true"] i{box-shadow:0 0 0 2px #c9a15b;background:#2a2219}
+.t3 .xdays{display:flex;gap:6px;padding:12px 16px 8px}
+.t3 .xdays button,.t3 .xtimes button{border:1px solid #2d2a25;border-radius:10px;font-size:11.5px;font-weight:600;color:#cfc6b8}
+.t3 .xdays button{flex:1;padding:6px 0}
+.t3 .xtimes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:0 16px}
+.t3 .xtimes button{padding:7px 0}
+.t3 .xtimes button:disabled{color:#4d4840;text-decoration:line-through;cursor:default}
+.t3 .xdays button[aria-pressed="true"],.t3 .xtimes button[aria-pressed="true"]{background:#c9a15b;border-color:#c9a15b;color:#141414}
+.t3 .xsvc{display:flex;justify-content:space-between;margin:12px 16px 0;padding-top:10px;border-top:1px solid #2d2a25;font-size:12px;color:#a79e91}
+.t3 .xsvc b{color:#efe6d8}
+.t3 .xbook{position:absolute;left:12px;right:12px;bottom:12px;height:46px;border-radius:12px;background:#c9a15b;color:#141414;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:13px}
+
+/* 4 · Estética: editorial y suave */
+.t4{background:#f6efe9;color:#2b1d22}
+.t4 .xtop{display:flex;align-items:center;justify-content:space-between;padding:14px 18px 4px}
+.t4 .xlogo{font-size:23px;font-style:italic}
+.t4 .xtop small{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase}
+.t4 h4{margin:0;padding:6px 18px 0;font-size:33px;line-height:.98;font-weight:400;letter-spacing:-.02em}
+.t4 h4 em{color:#b5607f}
+.t4 .xpics{display:grid;grid-template-columns:1.35fr 1fr;gap:8px;margin:14px 18px 0;height:170px}
+.t4 .xarch{border-radius:90px 90px 12px 12px;background:radial-gradient(circle at 30% 25%,#fff3 0 18%,transparent 19%),linear-gradient(160deg,#f3b7c9,#d97a9e 55%,#a9506f);position:relative;overflow:hidden}
+.t4 .xarch svg{position:absolute;inset:0;margin:auto;width:54px;height:54px;fill:#fff;opacity:.85}
+.t4 .xside{display:grid;grid-template-rows:1fr auto;gap:8px}
+.t4 .xdot{border-radius:50%;aspect-ratio:1;max-height:100%;margin-left:auto;background:linear-gradient(200deg,#f7d9c4,#e9a98b)}
+.t4 .xside p{margin:0;font-size:11px;line-height:1.3;color:#6d5a60}
+.t4 .xlist{list-style:none;margin:12px 18px 0;padding:0}
+.t4 .xlist li{display:flex;align-items:baseline;gap:8px;padding:8px 0;border-bottom:1px solid #e3d3c9;font-size:13px}
+.t4 .xlist li i{font-style:normal;font-size:10.5px;color:#b5607f;width:18px}
+.t4 .xlist li span{flex:1}
+.t4 .xbottom{position:absolute;left:18px;right:18px;bottom:16px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.t4 .xbottom span{background:#2b1d22;color:#f6efe9;border-radius:99px;padding:11px 16px;font-weight:600;font-size:12.5px;display:flex;align-items:center;gap:7px}
+.t4 .xbottom small{font-size:10.5px;color:#6d5a60;text-align:right;line-height:1.3}
 @media(max-width:1180px){.demos{grid-template-columns:repeat(2,minmax(0,1fr));max-width:720px;margin-inline:auto}}
 @media(max-width:960px){
 .demos{--gut:max(5vw,16px);display:flex;gap:14px;max-width:none;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);margin-inline:calc(var(--gut)*-1);padding:4px var(--gut) 12px;scrollbar-width:none}
@@ -490,9 +574,105 @@ footer.site .logo{color:#fff}
   <div class="wrap">
     <div class="head">
       <h2>Así puede verse tu negocio</h2>
-      <p class="lead">Cada página se hace a la medida del giro. Estas son ideas para algunos giros.</p>
+      <p class="lead">Cada página se diseña a la medida del giro: con pedidos, carrito de compras, citas o catálogo. Pruébalas, funcionan.</p>
     </div>
-    <div class="demos" id="demos"></div>
+    <div class="demos" id="demos">
+      <article class="demo">
+        <div class="mp t1" data-demo="orden" aria-label="Muestra de página para taquería, con pedido">
+          <div class="xtop"><span class="xlogo">DON CHUY</span><span class="xopen">Abierto</span></div>
+          <div class="xhero">
+            <h4>Tacos<br>al pastor</h4>
+            <p>Arma tu orden y te la llevamos a tu casa.</p>
+            <div class="xstk"><span>desde<b>$22</b></span></div>
+          </div>
+          <div class="xorder">
+            <h5>Tu orden <small>toca + o −</small></h5>
+            <div class="xrow" data-p="22"><span class="xic" style="background:#ff4f8b">P</span><span class="xnm">Pastor<small>$22 c/u</small></span><span class="xqty"><button type="button" aria-label="Quitar uno">−</button><output>3</output><button type="button" class="xadd" aria-label="Agregar uno">+</button></span></div>
+            <div class="xrow" data-p="24"><span class="xic" style="background:#ff7a2f">S</span><span class="xnm">Suadero<small>$24 c/u</small></span><span class="xqty"><button type="button" aria-label="Quitar uno">−</button><output>2</output><button type="button" class="xadd" aria-label="Agregar uno">+</button></span></div>
+            <div class="xrow" data-p="26"><span class="xic" style="background:#2bb673">C</span><span class="xnm">Campechano<small>$26 c/u</small></span><span class="xqty"><button type="button" aria-label="Quitar uno">−</button><output>0</output><button type="button" class="xadd" aria-label="Agregar uno">+</button></span></div>
+            <div class="xrow" data-p="65"><span class="xic" style="background:#7b5cff">G</span><span class="xnm">Gringa<small>$65 c/u</small></span><span class="xqty"><button type="button" aria-label="Quitar uno">−</button><output>1</output><button type="button" class="xadd" aria-label="Agregar uno">+</button></span></div>
+            <div class="xrow" data-p="30"><span class="xic" style="background:#1d1a16">H</span><span class="xnm">Horchata<small>$30 c/u</small></span><span class="xqty"><button type="button" aria-label="Quitar uno">−</button><output>1</output><button type="button" class="xadd" aria-label="Agregar uno">+</button></span></div>
+            <div class="xtot"><span>Total</span><b data-total>$209</b></div>
+          </div>
+          <div class="xsend wa">Enviar pedido<span><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#ico-wa"/></svg>WhatsApp</span></div>
+        </div>
+        <footer><b>Taquería</b><small>Pedidos</small></footer>
+      </article>
+
+      <article class="demo">
+        <div class="mp t2" data-demo="tienda" aria-label="Muestra de tienda de ropa, con carrito">
+          <div class="xtop"><span class="xlogo">MAREA</span><span class="xbag" aria-label="Carrito"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><output data-count>1</output></span></div>
+          <div class="xann">Envíos a todo el país</div>
+          <div class="xhead"><b>Nueva colección</b><small>Ver todo</small></div>
+          <div class="xcats"><span>Todo</span><span>Playeras</span><span>Sudaderas</span><span>Gorras</span></div>
+          <div class="xgrid">
+            <div class="xprod" data-p="349">
+              <div class="ximg" style="background:#efe7dc"><i>NUEVO</i><svg viewBox="0 0 100 100"><path fill="#fff" stroke="#d8cfc2" d="M35 18 22 24 10 40l12 8 6-6v42h44V42l6 6 12-8-12-16-13-6c-3 6-9 9-15 9s-12-3-15-9z"/></svg><span class="xopts"><button type="button" aria-pressed="false">S</button><button type="button" aria-pressed="true">M</button><button type="button" aria-pressed="false">L</button></span></div>
+              <div class="xnm"><span>Playera oversize</span><b>$349</b></div>
+              <button type="button" class="xadd">Agregar</button>
+            </div>
+            <div class="xprod" data-p="699">
+              <div class="ximg" style="background:#dfe6dc"><svg viewBox="0 0 100 100"><path fill="#5d6b58" d="M36 20c2-8 26-8 28 0l16 8 12 28-12 4-6-14v40H26V46l-6 14-12-4 12-28z"/><path fill="none" stroke="#46523f" stroke-width="2" d="M40 22c2 10 18 10 20 0M36 64h28v14H36z"/></svg><span class="xopts"><button type="button" aria-pressed="false">S</button><button type="button" aria-pressed="true">M</button><button type="button" aria-pressed="false">L</button></span></div>
+              <div class="xnm"><span>Sudadera</span><b>$699</b></div>
+              <button type="button" class="xadd">Agregar</button>
+            </div>
+            <div class="xprod" data-p="299">
+              <div class="ximg" style="background:#e6e1f2"><i>-20%</i><svg viewBox="0 0 100 100"><path fill="#2b2b2b" d="M18 62c0-26 64-26 64 0z"/><path fill="#2b2b2b" d="M60 60c16-2 32 2 34 8-14 2-28 0-38-2z"/><circle cx="50" cy="37" r="3" fill="#555"/></svg><span class="xopts"><button type="button" aria-pressed="true">Única</button></span></div>
+              <div class="xnm"><span>Gorra bordada</span><b>$299</b></div>
+              <button type="button" class="xadd">Agregar</button>
+            </div>
+            <div class="xprod" data-p="249">
+              <div class="ximg" style="background:#f6e2d6"><svg viewBox="0 0 100 100"><path fill="#e9d2b4" d="M24 40h52l-4 46H28z"/><path fill="none" stroke="#b89a74" stroke-width="3" d="M38 40c0-16 24-16 24 0"/><path fill="#b89a74" d="M40 60h20v3H40z"/></svg><span class="xopts"><button type="button" aria-pressed="true">Única</button></span></div>
+              <div class="xnm"><span>Bolsa de tela</span><b>$249</b></div>
+              <button type="button" class="xadd">Agregar</button>
+            </div>
+          </div>
+          <div class="xcart"><div><small data-items>1 producto</small><b data-total>$349</b></div><span>Pagar</span></div>
+        </div>
+        <footer><b>Tienda de ropa</b><small>Carrito</small></footer>
+      </article>
+
+      <article class="demo">
+        <div class="mp t3" data-demo="citas" aria-label="Muestra de página para barbería, con citas">
+          <div class="xtop"><span class="xlogo serif">NAVAJA</span><small>BARBERÍA</small></div>
+          <div class="xhero"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M8.6 7.6 20 18M8.6 16.4 20 6"/></svg><h4 class="serif">El corte que te define</h4></div>
+          <div class="xlbl">Elige a tu barbero</div>
+          <div class="xwho" data-group>
+            <button type="button" aria-pressed="true"><i>B</i>Beto</button>
+            <button type="button" aria-pressed="false"><i>I</i>Iván</button>
+            <button type="button" aria-pressed="false"><i>L</i>Luis</button>
+            <button type="button" aria-pressed="false"><i>R</i>Rafa</button>
+          </div>
+          <div class="xdays" data-group><button type="button" aria-pressed="false">Hoy</button><button type="button" aria-pressed="true">Mañana</button><button type="button" aria-pressed="false">Sábado</button></div>
+          <div class="xtimes" data-group>
+            <button type="button" disabled>10:00</button><button type="button" aria-pressed="false">11:30</button><button type="button" aria-pressed="true">13:00</button>
+            <button type="button" aria-pressed="false">16:00</button><button type="button" disabled>17:30</button><button type="button" aria-pressed="false">19:00</button>
+          </div>
+          <div class="xsvc"><span>Corte y barba</span><b>$260</b></div>
+          <div class="xbook wa"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#ico-wa"/></svg>Confirmar cita</div>
+        </div>
+        <footer><b>Barbería</b><small>Citas</small></footer>
+      </article>
+
+      <article class="demo">
+        <div class="mp t4" aria-label="Muestra de página para estética">
+          <div class="xtop"><span class="xlogo serif">Lila</span><small>Estética</small></div>
+          <h4 class="serif">Belleza<br><em>sin prisa.</em></h4>
+          <div class="xpics">
+            <div class="xarch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.1 6.4 6.4 2.1-6.4 2.1L12 19.5l-2.1-6.4-6.4-2.1 6.4-2.1z"/></svg></div>
+            <div class="xside"><div class="xdot"></div><p>Cabello, uñas y pestañas en un solo lugar.</p></div>
+          </div>
+          <ul class="xlist">
+            <li><i>01</i><span>Corte y peinado</span><b>$350</b></li>
+            <li><i>02</i><span>Uñas acrílicas</span><b>$450</b></li>
+            <li><i>03</i><span>Lifting de pestañas</span><b>$550</b></li>
+            <li><i>04</i><span>Tinte completo</span><b>$900</b></li>
+          </ul>
+          <div class="xbottom"><span class="wa"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#ico-wa"/></svg>Reservar</span><small>Mar a Dom<br>10:00 a 19:00</small></div>
+        </div>
+        <footer><b>Estética</b><small>Catálogo</small></footer>
+      </article>
+    </div>
     <div class="pager" id="demos-pager" aria-label="Cambiar de muestra">
       <button type="button" class="prev" aria-label="Muestra anterior"><svg viewBox="0 0 20 20"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg></button>
       <div class="dots"></div>
@@ -556,44 +736,43 @@ footer.site .logo{color:#fff}
   const WA = '';
   const SHOW = '';           // cómo se muestra el número, ej. '55 1234 5678'
 
-  const waIco = '<svg viewBox="0 0 32 32" aria-hidden="true"><use href="#ico-wa"/></svg>';
-  const art = {
-    taco:'<path d="M3 16a9 9 0 0 1 18 0z"/><path d="M6 12.5c1-.8 2-.8 3 0s2 .8 3 0 2-.8 3 0 2 .8 3 0"/><circle cx="8.5" cy="9.6" r=".7"/><circle cx="13" cy="8.6" r=".7"/><circle cx="16" cy="10.4" r=".7"/>',
-    tijera:'<circle cx="6" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M8.6 7.6 20 18M8.6 16.4 20 6"/>',
-    diente:'<path d="M7.5 3C5 3 3.5 5 3.5 7.5c0 3 1.5 4.6 2 7.2.5 3 1 6.3 2.4 6.3 1.5 0 1.6-3 2.6-5 .6-1.2 1.4-1.2 2 0 1 2 1.1 5 2.6 5 1.4 0 1.9-3.3 2.4-6.3.5-2.6 2-4.2 2-7.2C19.5 5 18 3 15.5 3c-1.6 0-2.4.8-4 .8S9.1 3 7.5 3z"/>',
-    brillo:'<path d="M12 2.5l2.1 6.4 6.4 2.1-6.4 2.1L12 19.5l-2.1-6.4-6.4-2.1 6.4-2.1z"/><path d="M19 17l.8 2.2L22 20l-2.2.8L19 23l-.8-2.2L16 20l2.2-.8z"/>'
+  // Muestras: pequeñas funciones para que se puedan probar.
+  const peso = n => '$' + n.toLocaleString('es-MX');
+  const orden = document.querySelector('[data-demo="orden"]');
+  const sumaOrden = () => {
+    let t = 0;
+    orden.querySelectorAll('.xrow').forEach(r => { t += +r.dataset.p * +r.querySelector('output').value; });
+    orden.querySelector('[data-total]').textContent = peso(t);
   };
-  const demos = [
-    {giro:'Taquería', logo:'DON CHUY', eyebrow:'Taquería · Col. Centro', name:'Tacos al pastor de trompo', tag:'Recién hechos todos los días. Pide para llevar o a domicilio.', btn:'Pedir por WhatsApp', list:'Menú', items:[['Taco al pastor','$22'],['Gringa de pastor','$65'],['Orden de 5 tacos','$95']], open:'Abierto hoy', hours:'Mar a Dom<br>6:00 pm a 1:00 am', a:'taco',
-     v:'--pg:#fff8f1;--tx:#2a160b;--hero:linear-gradient(140deg,#ff8a3d,#e0401c);--hx:#fff;--ac:#d9461b;--ln:#f0d9c6;--box:#ffeedd;--mapbg:#fbe6d3;--road:#fff'},
-    {giro:'Barbería', logo:'NAVAJA', eyebrow:'Barbería clásica', name:'Corte, barba y estilo', tag:'Agenda tu cita en un mensaje y llega sin esperar.', btn:'Agendar por WhatsApp', list:'Servicios', items:[['Corte de cabello','$180'],['Corte y barba','$260'],['Arreglo de barba','$120']], open:'Con citas hoy', hours:'Lun a Sáb<br>10:00 am a 8:00 pm', a:'tijera',
-     v:'--pg:#121212;--tx:#f3ebdd;--hero:linear-gradient(140deg,#3a2f25,#121212);--hx:#f3ebdd;--ac:#d6a85c;--ln:#2e2a25;--box:#1e1c19;--mapbg:#24211d;--road:#36312b'},
-    {giro:'Consultorio', logo:'DENTAL SONRISA', eyebrow:'Consultorio dental', name:'Tu sonrisa en buenas manos', tag:'Valoración, limpieza y tratamientos con cita previa.', btn:'Pedir cita', list:'Servicios', items:[['Valoración','$300'],['Limpieza dental','$650'],['Resina estética','$900']], open:'Citas esta semana', hours:'Lun a Vie<br>9:00 am a 7:00 pm', a:'diente',
-     v:'--pg:#f4f9fd;--tx:#0f2f45;--hero:linear-gradient(140deg,#4fb3e8,#1c6aa0);--hx:#fff;--ac:#1c6aa0;--ln:#d6e7f2;--box:#e3f1fa;--mapbg:#dcecf6;--road:#fff'},
-    {giro:'Estética', logo:'LILA', eyebrow:'Estética y uñas', name:'Luce increíble este fin', tag:'Reserva tu lugar y te confirmamos al momento.', btn:'Reservar por WhatsApp', list:'Paquetes', items:[['Corte y peinado','$350'],['Uñas acrílicas','$450'],['Tinte completo','$900']], open:'Lugares hoy', hours:'Mar a Dom<br>10:00 am a 7:00 pm', a:'brillo',
-     v:'--pg:#fff6fa;--tx:#4a1730;--hero:linear-gradient(140deg,#f6a9c6,#c2508a);--hx:#fff;--ac:#c2508a;--ln:#f3d6e3;--box:#fde6ef;--mapbg:#f9dfe9;--road:#fff'}
-  ];
-  document.getElementById('demos').innerHTML = demos.map(d => `
-    <article class="demo" style="${d.v}">
-      <div class="mp" aria-label="Muestra de página para ${d.giro.toLowerCase()}">
-        <div class="mp-nav"><span>${d.logo}</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg></div>
-        <div class="mp-hero">
-          <svg class="mp-art" viewBox="0 0 24 24" aria-hidden="true">${art[d.a]}</svg>
-          <small>${d.eyebrow}</small><strong>${d.name}</strong><p>${d.tag}</p>
-          <span class="mp-wa">${waIco}${d.btn}</span>
-        </div>
-        <div class="mp-body">
-          <h5>${d.list}</h5>
-          <ul class="mp-list">${d.items.map(i => `<li><span>${i[0]}</span><b>${i[1]}</b></li>`).join('')}</ul>
-          <div class="mp-info">
-            <div class="mp-hr"><i>${d.open}</i><span>${d.hours}</span></div>
-            <div class="mp-map" aria-hidden="true"></div>
-          </div>
-        </div>
-        <span class="mp-fab" aria-hidden="true">${waIco}</span>
-      </div>
-      <footer><b>${d.giro}</b><small>Muestra</small></footer>
-    </article>`).join('');
+  orden.querySelectorAll('.xrow output').forEach(o => { o.value = o.textContent; });
+  orden.addEventListener('click', e => {
+    const b = e.target.closest('.xqty button'); if (!b) return;
+    const o = b.parentNode.querySelector('output');
+    o.value = Math.max(0, Math.min(20, +o.value + (b.classList.contains('xadd') ? 1 : -1)));
+    sumaOrden();
+  });
+  sumaOrden();
+
+  const tienda = document.querySelector('[data-demo="tienda"]');
+  let piezas = 1, totalTienda = 349;
+  tienda.addEventListener('click', e => {
+    const talla = e.target.closest('.xopts button');
+    if (talla) { talla.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === talla ? 'true' : 'false')); return; }
+    const add = e.target.closest('.xadd'); if (!add) return;
+    piezas++; totalTienda += +add.closest('.xprod').dataset.p;
+    const c = tienda.querySelector('[data-count]');
+    c.textContent = piezas; c.classList.remove('xpop'); void c.offsetWidth; c.classList.add('xpop');
+    setTimeout(() => c.classList.remove('xpop'), 220);
+    tienda.querySelector('[data-items]').textContent = piezas + (piezas === 1 ? ' producto' : ' productos');
+    tienda.querySelector('[data-total]').textContent = peso(totalTienda);
+    add.textContent = 'Agregado ✓'; add.classList.add('xok');
+    clearTimeout(add._t); add._t = setTimeout(() => { add.textContent = 'Agregar'; add.classList.remove('xok'); }, 1100);
+  });
+
+  document.querySelector('[data-demo="citas"]').addEventListener('click', e => {
+    const b = e.target.closest('[data-group] button'); if (!b || b.disabled) return;
+    b.parentNode.querySelectorAll('button').forEach(x => { if (!x.disabled) x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+  });
 
   const digits = WA.replace(/\D/g, '');
   if (digits) {
