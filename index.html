@@ -234,22 +234,42 @@ nav .btn{min-height:44px;padding:0 18px;font-size:15px}
 .step p{color:#b9b9b9}
 @media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr);gap:28px;padding-left:22px}.steps::before{left:6px;right:auto;top:6px;bottom:6px;width:2px;height:auto}.step{position:relative;padding:0}.step::before{content:"";position:absolute;left:-21px;top:9px;width:12px;height:12px;border-radius:50%;background:#fff}.step:last-child::before{background:var(--wa)}}
 
-/* demos */
+/* muestras */
 .demos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.demo{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--bg)}
-.demo .bar{display:flex;gap:5px;padding:10px 12px;background:var(--card)}
-.demo .bar i{width:8px;height:8px;border-radius:50%;background:var(--line)}
-.demo .face{padding:18px 16px 16px;min-height:150px;display:flex;flex-direction:column;gap:8px}
-.demo .face strong{font-size:18px;line-height:1.1}
-.demo .face em{font-style:normal;font-size:13px;opacity:.85}
-.demo .face span{margin-top:auto;align-self:flex-start;font-size:12px;font-weight:700;border-radius:99px;padding:6px 12px;background:var(--wa);color:#06210f}
-.demo .lines{display:grid;gap:6px;margin-top:4px}
-.demo .lines b{height:7px;border-radius:4px;background:currentColor;opacity:.25}
-.demo .lines b:nth-child(2){width:70%}
+.demo{border-radius:26px;overflow:hidden;border:1px solid var(--line);background:var(--bg);display:flex;flex-direction:column;box-shadow:0 24px 48px -30px rgba(0,0,0,.45)}
+.mp{height:560px;display:flex;flex-direction:column;background:var(--pg);color:var(--tx);position:relative;overflow:hidden;font-size:13px;line-height:1.35}
+.mp-nav{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;font-weight:800;font-size:13px;letter-spacing:.02em}
+.mp-nav svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.mp-hero{position:relative;margin:0 10px;border-radius:18px;padding:20px 18px 18px;background:var(--hero);color:var(--hx);overflow:hidden;min-height:196px;display:flex;flex-direction:column}
+.mp-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 20%,rgba(255,255,255,.28),transparent 45%),radial-gradient(circle at 10% 110%,rgba(0,0,0,.22),transparent 55%)}
+.mp-art{position:absolute;right:-18px;bottom:-14px;width:128px;height:128px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;opacity:.3;transform:rotate(-12deg)}
+.mp-hero>*{position:relative}
+.mp-hero small{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.mp-hero strong{font-size:25px;line-height:1.02;letter-spacing:-.03em;font-weight:800;margin:6px 0 6px;max-width:80%}
+.mp-hero p{font-size:12.5px;opacity:.9;max-width:78%}
+.mp-wa{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:7px;background:#25d366;color:#06210f;font-weight:700;font-size:12.5px;border-radius:99px;padding:8px 14px 8px 11px;box-shadow:0 8px 18px -8px rgba(0,0,0,.45)}
+.mp-wa svg,.mp-fab svg{width:15px;height:15px;fill:currentColor}
+.mp-body{flex:1;display:flex;flex-direction:column;padding:14px 16px 16px;min-height:0}
+.mp-body h5{margin:0 0 6px;font-size:14px;font-weight:800;letter-spacing:-.01em}
+.mp-list{list-style:none;margin:0;padding:0}
+.mp-list li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed var(--ln)}
+.mp-list b{color:var(--ac);font-weight:800}
+.mp-info{flex:1;display:grid;grid-template-columns:1fr 1.15fr;gap:10px;margin-top:12px;min-height:96px}
+.mp-hr{border-radius:14px;background:var(--box);padding:11px 12px;display:flex;flex-direction:column;gap:4px;font-size:12px}
+.mp-hr i{font-style:normal;font-weight:800;font-size:12px;display:flex;align-items:center;gap:5px}
+.mp-hr i::before{content:"";width:7px;height:7px;border-radius:50%;background:#25d366}
+.mp-hr span{opacity:.8}
+.mp-map{position:relative;border-radius:14px;overflow:hidden;background:linear-gradient(90deg,transparent 46%,var(--road) 46% 54%,transparent 54%),linear-gradient(0deg,transparent 40%,var(--road) 40% 48%,transparent 48%),linear-gradient(28deg,transparent 70%,var(--road) 70% 75%,transparent 75%),var(--mapbg)}
+.mp-map::after{content:"";position:absolute;left:50%;top:44%;width:18px;height:18px;margin:-18px 0 0 -9px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--ac);box-shadow:0 0 0 3px rgba(255,255,255,.85)}
+.mp-fab{position:absolute;right:14px;bottom:14px;width:40px;height:40px;border-radius:50%;background:#25d366;color:#06210f;display:grid;place-items:center;box-shadow:0 10px 20px -8px rgba(0,0,0,.5)}
 .demo footer{padding:12px 16px;display:flex;justify-content:space-between;gap:8px;font-size:14px;border-top:1px solid var(--line)}
 .demo footer small{color:var(--soft)}
-@media(max-width:960px){.demos{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:480px){.demos{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1180px){.demos{grid-template-columns:repeat(2,minmax(0,1fr));max-width:720px;margin-inline:auto}}
+@media(max-width:960px){
+.demos{--gut:max(5vw,16px);display:flex;gap:14px;max-width:none;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);margin-inline:calc(var(--gut)*-1);padding:4px var(--gut) 12px;scrollbar-width:none}
+.demos::-webkit-scrollbar{display:none}
+.demo{flex:0 0 min(84%,330px);scroll-snap-align:start;scroll-snap-stop:always}
+}
 
 /* preguntas */
 .faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px)}
@@ -441,7 +461,7 @@ footer.site .logo{color:#fff}
         <a class="btn" data-wa="Hola Nextweb, me interesa el plan de mantenimiento." href="#contacto">Quiero mantenimiento</a>
       </article>
     </div>
-    <div class="pager" aria-label="Cambiar de paquete">
+    <div class="pager" id="plans-pager" aria-label="Cambiar de paquete">
       <button type="button" class="prev" aria-label="Paquete anterior"><svg viewBox="0 0 20 20"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg></button>
       <div class="dots"></div>
       <button type="button" class="next" aria-label="Paquete siguiente"><svg viewBox="0 0 20 20"><path d="M7.5 4.5 13 10l-5.5 5.5"/></svg></button>
@@ -473,6 +493,12 @@ footer.site .logo{color:#fff}
       <p class="lead">Cada página se hace a la medida del giro. Estas son ideas para algunos giros.</p>
     </div>
     <div class="demos" id="demos"></div>
+    <div class="pager" id="demos-pager" aria-label="Cambiar de muestra">
+      <button type="button" class="prev" aria-label="Muestra anterior"><svg viewBox="0 0 20 20"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg></button>
+      <div class="dots"></div>
+      <button type="button" class="next" aria-label="Muestra siguiente"><svg viewBox="0 0 20 20"><path d="M7.5 4.5 13 10l-5.5 5.5"/></svg></button>
+    </div>
+    <span class="swipe">Desliza para ver las 4 muestras</span>
     <p class="note">Diseños de muestra con negocios ficticios.</p>
   </div>
 </section>
@@ -530,19 +556,41 @@ footer.site .logo{color:#fff}
   const WA = '';
   const SHOW = '';           // cómo se muestra el número, ej. '55 1234 5678'
 
+  const waIco = '<svg viewBox="0 0 32 32" aria-hidden="true"><use href="#ico-wa"/></svg>';
+  const art = {
+    taco:'<path d="M3 16a9 9 0 0 1 18 0z"/><path d="M6 12.5c1-.8 2-.8 3 0s2 .8 3 0 2-.8 3 0 2 .8 3 0"/><circle cx="8.5" cy="9.6" r=".7"/><circle cx="13" cy="8.6" r=".7"/><circle cx="16" cy="10.4" r=".7"/>',
+    tijera:'<circle cx="6" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M8.6 7.6 20 18M8.6 16.4 20 6"/>',
+    diente:'<path d="M7.5 3C5 3 3.5 5 3.5 7.5c0 3 1.5 4.6 2 7.2.5 3 1 6.3 2.4 6.3 1.5 0 1.6-3 2.6-5 .6-1.2 1.4-1.2 2 0 1 2 1.1 5 2.6 5 1.4 0 1.9-3.3 2.4-6.3.5-2.6 2-4.2 2-7.2C19.5 5 18 3 15.5 3c-1.6 0-2.4.8-4 .8S9.1 3 7.5 3z"/>',
+    brillo:'<path d="M12 2.5l2.1 6.4 6.4 2.1-6.4 2.1L12 19.5l-2.1-6.4-6.4-2.1 6.4-2.1z"/><path d="M19 17l.8 2.2L22 20l-2.2.8L19 23l-.8-2.2L16 20l2.2-.8z"/>'
+  };
   const demos = [
-    {name:'Barbería Navaja', what:'Citas por WhatsApp, cortes y precios', bg:'#1f1f1f', fg:'#f2e6d0', btn:'Agendar cita', giro:'Barbería'},
-    {name:'Dental Sonrisa', what:'Servicios, horarios y ubicación', bg:'#e8f4fb', fg:'#0f3d5c', btn:'Pedir cita', giro:'Consultorio'},
-    {name:'Taller El Pistón', what:'Servicios, garantía y mapa', bg:'#1d3557', fg:'#ffffff', btn:'Cotizar servicio', giro:'Taller mecánico'},
-    {name:'Estética Lila', what:'Galería, paquetes y reservas', bg:'#f7e1ea', fg:'#5a1f3a', btn:'Reservar', giro:'Estética'}
+    {giro:'Taquería', logo:'DON CHUY', eyebrow:'Taquería · Col. Centro', name:'Tacos al pastor de trompo', tag:'Recién hechos todos los días. Pide para llevar o a domicilio.', btn:'Pedir por WhatsApp', list:'Menú', items:[['Taco al pastor','$22'],['Gringa de pastor','$65'],['Orden de 5 tacos','$95']], open:'Abierto hoy', hours:'Mar a Dom<br>6:00 pm a 1:00 am', a:'taco',
+     v:'--pg:#fff8f1;--tx:#2a160b;--hero:linear-gradient(140deg,#ff8a3d,#e0401c);--hx:#fff;--ac:#d9461b;--ln:#f0d9c6;--box:#ffeedd;--mapbg:#fbe6d3;--road:#fff'},
+    {giro:'Barbería', logo:'NAVAJA', eyebrow:'Barbería clásica', name:'Corte, barba y estilo', tag:'Agenda tu cita en un mensaje y llega sin esperar.', btn:'Agendar por WhatsApp', list:'Servicios', items:[['Corte de cabello','$180'],['Corte y barba','$260'],['Arreglo de barba','$120']], open:'Con citas hoy', hours:'Lun a Sáb<br>10:00 am a 8:00 pm', a:'tijera',
+     v:'--pg:#121212;--tx:#f3ebdd;--hero:linear-gradient(140deg,#3a2f25,#121212);--hx:#f3ebdd;--ac:#d6a85c;--ln:#2e2a25;--box:#1e1c19;--mapbg:#24211d;--road:#36312b'},
+    {giro:'Consultorio', logo:'DENTAL SONRISA', eyebrow:'Consultorio dental', name:'Tu sonrisa en buenas manos', tag:'Valoración, limpieza y tratamientos con cita previa.', btn:'Pedir cita', list:'Servicios', items:[['Valoración','$300'],['Limpieza dental','$650'],['Resina estética','$900']], open:'Citas esta semana', hours:'Lun a Vie<br>9:00 am a 7:00 pm', a:'diente',
+     v:'--pg:#f4f9fd;--tx:#0f2f45;--hero:linear-gradient(140deg,#4fb3e8,#1c6aa0);--hx:#fff;--ac:#1c6aa0;--ln:#d6e7f2;--box:#e3f1fa;--mapbg:#dcecf6;--road:#fff'},
+    {giro:'Estética', logo:'LILA', eyebrow:'Estética y uñas', name:'Luce increíble este fin', tag:'Reserva tu lugar y te confirmamos al momento.', btn:'Reservar por WhatsApp', list:'Paquetes', items:[['Corte y peinado','$350'],['Uñas acrílicas','$450'],['Tinte completo','$900']], open:'Lugares hoy', hours:'Mar a Dom<br>10:00 am a 7:00 pm', a:'brillo',
+     v:'--pg:#fff6fa;--tx:#4a1730;--hero:linear-gradient(140deg,#f6a9c6,#c2508a);--hx:#fff;--ac:#c2508a;--ln:#f3d6e3;--box:#fde6ef;--mapbg:#f9dfe9;--road:#fff'}
   ];
   document.getElementById('demos').innerHTML = demos.map(d => `
-    <article class="demo">
-      <div class="bar"><i></i><i></i><i></i></div>
-      <div class="face" style="background:${d.bg};color:${d.fg}">
-        <strong>${d.name}</strong><em>${d.what}</em>
-        <div class="lines"><b></b><b></b></div>
-        <span>${d.btn}</span>
+    <article class="demo" style="${d.v}">
+      <div class="mp" aria-label="Muestra de página para ${d.giro.toLowerCase()}">
+        <div class="mp-nav"><span>${d.logo}</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg></div>
+        <div class="mp-hero">
+          <svg class="mp-art" viewBox="0 0 24 24" aria-hidden="true">${art[d.a]}</svg>
+          <small>${d.eyebrow}</small><strong>${d.name}</strong><p>${d.tag}</p>
+          <span class="mp-wa">${waIco}${d.btn}</span>
+        </div>
+        <div class="mp-body">
+          <h5>${d.list}</h5>
+          <ul class="mp-list">${d.items.map(i => `<li><span>${i[0]}</span><b>${i[1]}</b></li>`).join('')}</ul>
+          <div class="mp-info">
+            <div class="mp-hr"><i>${d.open}</i><span>${d.hours}</span></div>
+            <div class="mp-map" aria-hidden="true"></div>
+          </div>
+        </div>
+        <span class="mp-fab" aria-hidden="true">${waIco}</span>
       </div>
       <footer><b>${d.giro}</b><small>Muestra</small></footer>
     </article>`).join('');
@@ -561,36 +609,39 @@ footer.site .logo{color:#fff}
     document.body.classList.add('soon');
   }
 
-  // Paquetes: en celular se deslizan uno por uno, con puntos y flechas.
-  const plans = document.querySelector('.plans'), cards = [...plans.querySelectorAll('.plan')];
-  const pager = document.querySelector('.pager'), dots = pager.querySelector('.dots');
-  const prev = pager.querySelector('.prev'), next = pager.querySelector('.next');
-  cards.forEach((c, i) => {
-    const d = document.createElement('button');
-    d.type = 'button';
-    d.setAttribute('aria-label', 'Ver ' + c.querySelector('h3').textContent);
-    d.onclick = () => go(i);
-    dots.appendChild(d);
-  });
-  const go = i => {
-    i = Math.max(0, Math.min(cards.length - 1, i));
-    plans.scrollTo({ left: cards[i].offsetLeft - cards[0].offsetLeft, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  // Paquetes y muestras: en celular se deslizan uno por uno, con puntos y flechas.
+  const slider = (track, pager) => {
+    const cards = [...track.children], dots = pager.querySelector('.dots');
+    const prev = pager.querySelector('.prev'), next = pager.querySelector('.next');
+    let cur = -1;
+    const go = i => {
+      i = Math.max(0, Math.min(cards.length - 1, i));
+      track.scrollTo({ left: cards[i].offsetLeft - cards[0].offsetLeft, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    };
+    cards.forEach((c, i) => {
+      const d = document.createElement('button');
+      d.type = 'button';
+      d.setAttribute('aria-label', 'Ver ' + (c.querySelector('h3, footer b')?.textContent || i + 1));
+      d.onclick = () => go(i);
+      dots.appendChild(d);
+    });
+    const mark = () => {
+      const x = track.scrollLeft, max = track.scrollWidth - track.clientWidth;
+      let i = 0, best = Infinity;
+      cards.forEach((c, k) => { const dd = Math.abs(c.offsetLeft - cards[0].offsetLeft - x); if (dd < best) { best = dd; i = k; } });
+      if (max > 0 && x >= max - 4) i = cards.length - 1;
+      if (i === cur) return;
+      cur = i;
+      [...dots.children].forEach((d, k) => d.setAttribute('aria-current', k === i ? 'true' : 'false'));
+      prev.disabled = i === 0; next.disabled = i === cards.length - 1;
+    };
+    prev.onclick = () => go(cur - 1); next.onclick = () => go(cur + 1);
+    track.addEventListener('scroll', () => requestAnimationFrame(mark), { passive: true });
+    addEventListener('resize', () => { cur = -1; mark(); });
+    mark();
   };
-  let cur = -1;
-  const mark = () => {
-    const x = plans.scrollLeft, max = plans.scrollWidth - plans.clientWidth;
-    let i = 0, best = Infinity;
-    cards.forEach((c, k) => { const dd = Math.abs(c.offsetLeft - cards[0].offsetLeft - x); if (dd < best) { best = dd; i = k; } });
-    if (max > 0 && x >= max - 4) i = cards.length - 1;
-    if (i === cur) return;
-    cur = i;
-    [...dots.children].forEach((d, k) => d.setAttribute('aria-current', k === i ? 'true' : 'false'));
-    prev.disabled = i === 0; next.disabled = i === cards.length - 1;
-  };
-  prev.onclick = () => go(cur - 1); next.onclick = () => go(cur + 1);
-  plans.addEventListener('scroll', () => requestAnimationFrame(mark), { passive: true });
-  addEventListener('resize', () => { cur = -1; mark(); });
-  mark();
+  slider(document.querySelector('.plans'), document.getElementById('plans-pager'));
+  slider(document.getElementById('demos'), document.getElementById('demos-pager'));
 
   // Portada: escala el escenario y hace girar el anillo de tarjetas.
   const box = document.getElementById('ohs'), view = document.getElementById('ohview'), stage = document.getElementById('stage'), spin = document.getElementById('spin');
