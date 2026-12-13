@@ -116,9 +116,16 @@ nav .btn{min-height:44px;padding:0 18px;font-size:15px}
 .corners p::before{content:"";position:absolute;top:0;width:28px;height:2px;border-radius:1px;background:var(--line2)}
 .corners p:last-child{text-align:right}.corners p:last-child::before{right:0}
 .corners b{color:var(--ink);font-weight:600}
+.ohview{position:relative}
+.ohs.narrow{display:flex;flex-direction:column;margin-top:0}
 .ohs.narrow .side{display:none}
-.ohs.narrow .corners{position:static;justify-content:center;padding:20px 16px 32px;gap:28px}
-.ohs.narrow .corners p:last-child{text-align:left}.ohs.narrow .corners p:last-child::before{right:auto}
+.ohs.narrow .ohview{overflow:hidden;-webkit-mask-image:linear-gradient(#000 74%,transparent);mask-image:linear-gradient(#000 74%,transparent)}
+.ohs.narrow .corners{order:-1;position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;max-width:460px;margin:0 auto;padding:30px 16px 6px;animation:none}
+.ohs.narrow .corners p{text-align:left;padding:14px 14px 15px;border-radius:16px;background:var(--cardbg);box-shadow:0 0 0 1px var(--line2);font-size:14px;line-height:19px}
+.ohs.narrow .corners p::before{display:none}
+.ohs.narrow .corners br{display:none}
+.ohs.narrow .corners b{display:block;margin-bottom:4px;font-size:15px;line-height:19px}
+@media(max-width:760px){.hero h1{font-size:clamp(32px,9.4vw,60px);line-height:1.02}.hero .lead{font-size:16.5px;line-height:1.5;margin:16px auto 26px;max-width:34ch}}
 @media(prefers-reduced-motion:no-preference){
 @keyframes oh-rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @keyframes oh-up{from{opacity:0;transform:translateY(70px) scale(.96)}to{opacity:1;transform:translateZ(0)}}
@@ -286,6 +293,7 @@ footer.site .logo{color:#fff}
     </div>
   </div>
   <div class="ohs" id="ohs">
+    <div class="ohview" id="ohview">
     <div class="oh-stage" id="stage">
       <svg class="abs lines side" viewBox="0 0 1240 620" aria-hidden="true">
         <path class="base" style="--len:240" d="M190 318C190 392 232 452 392 466"/>
@@ -337,6 +345,7 @@ footer.site .logo{color:#fff}
           <text><textPath href="#oh-circ" textLength="222">PÁGINAS WEB • NEGOCIOS LOCALES •</textPath></text></svg>
         <svg class="mk" viewBox="0 0 320 260"><path d="M0 0h70l130 130-130 130H0l130-130z"/><path d="M120 0h70l130 130-130 130h-70l130-130z"/></svg>
       </div>
+    </div>
     </div>
     <div class="corners">
       <p><b>Lista en 5 a 7 días</b><br>y hecha para celular.</p>
@@ -533,13 +542,14 @@ footer.site .logo{color:#fff}
   }
 
   // Portada: escala el escenario y hace girar el anillo de tarjetas.
-  const box = document.getElementById('ohs'), stage = document.getElementById('stage'), spin = document.getElementById('spin');
+  const box = document.getElementById('ohs'), view = document.getElementById('ohview'), stage = document.getElementById('stage'), spin = document.getElementById('spin');
   const fit = () => {
-    const w = box.clientWidth, narrow = w < 760;
-    const s = narrow ? Math.min(1, w / 860) : Math.min(1, w / 1240);
+    const w = box.clientWidth, narrow = w < 960;
+    // En celular se acerca la escena (se recortan los lados) y se quita el espacio vacío de arriba.
+    const s = narrow ? Math.min(1, w / 640) : Math.min(1, w / 1240), top = narrow ? 100 : 0;
     box.classList.toggle('narrow', narrow);
-    stage.style.transform = 'translateX(' + ((w - 1240 * s) / 2) + 'px) scale(' + s + ')';
-    box.style.height = (narrow ? 600 * s + 'px' : 620 * s + 'px');
+    stage.style.transform = 'translate(' + ((w - 1240 * s) / 2) + 'px,' + (-top * s) + 'px) scale(' + s + ')';
+    view.style.height = (620 - top) * s + 'px';
   };
   const ohRo = new ResizeObserver(fit); ohRo.observe(box); fit();
 
